@@ -1,0 +1,31 @@
+{
+  "$schema": "https://hcli.docs.hex-rays.com/schemas/ida-plugin.json",
+  "IDAMetadataDescriptorVersion": 1,
+  "plugin": {
+      "name": "yara4ida",
+      "version": "1.2.0",
+      "entryPoint": "yara4ida",
+      "idaVersions": ">=9.4",
+      "platforms": ["windows-x86_64"],
+      "license": "MIT and GPL 2.0 and BSD 3-Clause",
+      "description": "Scans IDA segments with YARA rules, including bundled Signsrch-derived signatures for cryptography, hashing, and compression.",
+      "categories": [
+        "debugging-and-tracing",
+        "ui-ux-and-visualization",
+        "deobfuscation"
+      ],
+    "keywords": [
+      "yara",
+      "yara-rules",
+      "signature-scanning",
+      "signsrch",
+      "cryptography",
+      "hashing",
+      "compression"
+    ],
+    "urls": {"repository": "https://github.com/kweatherman/yara4ida"},
+    "authors": [
+      {"name": "kweatherman", "email": "kweatherman@users.noreply.github.com"}
+    ]
+  }
+}
