@@ -7,9 +7,12 @@ And as a general upgraded replacement for my deprecated IDA Signsrch plugin.
 
 ### Installation
 
-Copy `yara4ida.dll` and the `yara4ida_rules` folder to your IDA `plugins` folder.   
-The default IDA hot key is "Alt-Y", but can be configured to another via your IDA "plugins.cfg" config file.  
-Requires IDA Pro version 9.2 or later.  
+1) Use the IDA plugin manager: `hcli plugin install ida2pdb`  
+   Which has the advantage of making plugins easier to update.   
+   See [Introducing the IDA Plugin Manager](https://hex-rays.com/blog/introducing-the-ida-plugin-manager) on how to install the `hcli` tool et al.
+2) Or copy `yara4ida.dll` and the `yara4ida_rules` folder to your `%APPDATA%\Hex-Rays\IDA Pro\plugins` folder.   
+   The default IDA hot key is "Alt-Y", but can be configured to via your IDA "plugins.cfg" config file.  
+   Requires IDA Pro version 9.4 or later.  
 
 ### Using
 Invoke the plugin via hotkey or from the IDA Edit/Plugin menu -> "Yara4Ida".  
