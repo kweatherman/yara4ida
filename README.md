@@ -7,7 +7,7 @@ And as a general upgraded replacement for my deprecated IDA Signsrch plugin.
 
 ### Installation
 
-1) Use the IDA plugin manager: `hcli plugin install ida2pdb`  
+1) Use the IDA plugin manager: `hcli plugin install yara4ida`  
    Which has the advantage of making plugins easier to update.   
    See [Introducing the IDA Plugin Manager](https://hex-rays.com/blog/introducing-the-ida-plugin-manager) on how to install the `hcli` tool et al.
 2) Or copy `yara4ida.dll` and the `yara4ida_rules` folder to your `%APPDATA%\Hex-Rays\IDA Pro\plugins` folder.   
